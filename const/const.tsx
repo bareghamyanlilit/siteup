@@ -69,6 +69,25 @@ export const works = [
   },
   {
     name: "Հարսանեկան",
+    link: "https://l029.vercel.app",
+    src: "/works/L029.png",
+    code:"L029",
+    price:"7500",
+    imgcount:1,
+    data:{
+      "Հյուրերի նստեցում" :false,
+      "Հյուրերի գրանցման համակարգ" :false,
+      "Թարգմանություն":false,
+      "Դրես Կոդ":false,
+      "Գալերյա հատված":false,
+      "Նամակի հատված":true,
+      "Կալենդար հատված":false,
+      "Աստվածաշնչյան հատված":false
+    },
+    rsvp:false
+  },
+  {
+    name: "Հարսանեկան",
     link: "https://l028.vercel.app",
     src: "/works/L028.png",
     code:"L028",
