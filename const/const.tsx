@@ -31,6 +31,44 @@ export const socials = [
 export const works = [
   {
     name: "Հարսանեկան",
+    link: "https://l031.vercel.app",
+    src: "/works/L031.png",
+    code:"L031",
+    price:"8500",
+    imgcount:2,
+    data:{
+      "Հյուրերի նստեցում" :false,
+      "Հյուրերի գրանցման համակարգ" :false,
+      "Թարգմանություն":false,
+      "Դրես Կոդ":false,
+      "Գալերյա հատված":false,
+      "Նամակի հատված":true,
+      "Կալենդար հատված":true,
+      "Աստվածաշնչյան հատված":false
+    },
+    rsvp:false
+  },
+  {
+    name: "Հարսանեկան",
+    link: "https://l030.vercel.app",
+    src: "/works/L030.png",
+    code:"L030",
+    price:"14500",
+    imgcount:4,
+    data:{
+      "Հյուրերի նստեցում" :false,
+      "Հյուրերի գրանցման համակարգ" :false,
+      "Թարգմանություն":false,
+      "Դրես Կոդ":true,
+      "Գալերյա հատված":true,
+      "Նամակի հատված":true,
+      "Կալենդար հատված":true,
+      "Աստվածաշնչյան հատված":false
+    },
+    rsvp:false
+  },
+  {
+    name: "Հարսանեկան",
     link: "https://l028.vercel.app",
     src: "/works/L028.png",
     code:"L028",
@@ -167,7 +205,7 @@ export const works = [
     link: "https://l022.vercel.app",
     src: "/works/L022.png",
     code:"L022",
-    price:"19500",
+    price:"20500",
     imgcount:3,
     data:{
       "Հյուրերի նստեցում" :false,
